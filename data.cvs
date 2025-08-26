@@ -1,0 +1,9 @@
+Print Working Directory,pwd
+List the current directory,ls
+List the current directory with permissions,ls -l
+List the current directory with permissions along with hidden files,ls -l -a
+Change directory,cd
+How to change directory to one level higher,cd ..
+How to change directory to system root,cd /
+How to change directory to user home holder,cd ~
+Make a new directory,mkdir
